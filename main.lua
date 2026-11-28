@@ -27,6 +27,26 @@ end
 
     Use this if you're curious on how anything here works >v<
 ]]
+--- Pets n Such ---
+
+if _G.wpets then
+    local E_MODEL_BUCKET = smlua_model_util_get_id('bucket_geo')
+    local ID_BUCKET = _G.wpets.add_pet({
+	    name = "Bucket", credit = "Honk B. Clowne",
+	    description = "bro it's bucket",
+	    modelID = E_MODEL_BUCKET,
+	    scale = 1.0, yOffset = 0, flying = false
+    })
+
+    _G.wpets.set_pet_anims_head(ID_BUCKET)
+
+    _G.wpets.set_pet_sounds(ID_BUCKET, {
+	    spawn = 'frying_pan_hit_02.ogg',
+	    happy = 'bucket.ogg',
+	    vanish = 'frying_pan_hit_02.ogg',
+	    step = nil,
+    })
+end
 
 --- Load Models ---
 local E_MODEL_HONK = smlua_model_util_get_id("honk_geo")      -- Located in "actors"
@@ -49,40 +69,40 @@ local VOICETABLE_HONK = {
 	[CHAR_SOUND_UH2] =               'honk_jeez.ogg', -- Quick ledge get up
 	[CHAR_SOUND_UH2_2] =             'CharLongJumpLand.ogg', -- Landing after long jump
 	[CHAR_SOUND_DOH] =               'honk_crash2.ogg', -- Hard wall bonk
-	[CHAR_SOUND_OOOF] =              'honk_wtf.ogg', -- Attacked in air
-	[CHAR_SOUND_OOOF2] =             'honk_myback.ogg', -- Land from hard bonk
+	[CHAR_SOUND_OOOF] =              'honk_bb_wtf.ogg', -- Attacked in air
+	[CHAR_SOUND_OOOF2] =             {'honk_bb_dammit0.ogg', 'honk_bb_dammit1.ogg'}, -- Land from hard bonk
 	[CHAR_SOUND_HAHA] =              'honk_landing.ogg', -- Landing triple jump
 	[CHAR_SOUND_HAHA_2] =            'CharWaterLanding.ogg', -- Landing in water from big fall
 	[CHAR_SOUND_YAHOO] =             {'toad_hoo.ogg', 'toad_yeahhaha.ogg'}, -- Long jump
 	[CHAR_SOUND_DOH] =               'CharBonk.ogg', -- Long jump wall bonk
-	[CHAR_SOUND_WHOA] =              'honk_ohmygod.ogg', -- Grabbing ledge
-	[CHAR_SOUND_EEUH] =              'honk_climb.ogg', -- Climbing over ledge
+	[CHAR_SOUND_WHOA] =              'honk_lucky.ogg', -- Grabbing ledge
+	[CHAR_SOUND_EEUH] =              'honk_ohmygod.ogg', -- Climbing over ledge
 	[CHAR_SOUND_WAAAOOOW] =          'Screams_Male_03.ogg', -- Falling a long distance
 	[CHAR_SOUND_TWIRL_BOUNCE] =      {'honk_spin1.ogg', 'honk_spin2.ogg', 'honk_spin3.ogg'}, -- Bouncing off of a flower spring
 	[CHAR_SOUND_GROUND_POUND_WAH] =  'CharGroundPound.ogg', -- Ground Pound after startup
-	[CHAR_SOUND_WAH2] =              'honk_morning.ogg', -- Throwing something
+	[CHAR_SOUND_WAH2] =              'honk_bb_thatswhatimtalkinabout.ogg', -- Throwing something
 	[CHAR_SOUND_HRMM] =              'honk_myshoulder.ogg', -- Lifting something
-	[CHAR_SOUND_HERE_WE_GO] =        'honk_okay.ogg', -- Star get
-	[CHAR_SOUND_SO_LONGA_BOWSER] =   'honk_sorry.ogg', -- Throwing Bowser
+	[CHAR_SOUND_HERE_WE_GO] =        'honk_bb_ohokay.ogg', -- Star get
+	[CHAR_SOUND_SO_LONGA_BOWSER] =   {'honk_bb_dididothat.ogg', 'honk_sorry.ogg', 'honk_bb_misinput.ogg'}, -- Throwing Bowser
 --DAMAGE
-	[CHAR_SOUND_ATTACKED] =          {'honk_wtf.ogg', 'honk_problem.ogg', 'honk_due.ogg'}, -- Damaged
-	[CHAR_SOUND_PANTING] =           'honk_ow.ogg', -- Low health
+	[CHAR_SOUND_ATTACKED] =          {'honk_bb_ow1.ogg', 'honk_bb_ow2.ogg', 'honk_bb_ow3.ogg'}, -- Damaged
+	[CHAR_SOUND_PANTING] =           'honk_low.ogg', -- Low health
 	[CHAR_SOUND_PANTING_COLD] =      'honk_phew.ogg', -- Getting cold
 	[CHAR_SOUND_ON_FIRE] =           'CharBurned.ogg', -- Burned
 --SLEEP SOUNDS
 	[CHAR_SOUND_IMA_TIRED] =         'honk_sleepy.ogg', -- Mario feeling tired
 	[CHAR_SOUND_YAWNING] =           'CharYawn.ogg', -- Mario yawning before he sits down to sleep
-	[CHAR_SOUND_SNORING1] =          'CharSnore.ogg', -- Snore Inhale
-	[CHAR_SOUND_SNORING2] =          'CharExhale.ogg', -- Exhale
+	[CHAR_SOUND_SNORING1] =          'honk_snore1.ogg', -- Snore Inhale
+	[CHAR_SOUND_SNORING2] =          'honk_snore2.ogg', -- Exhale
 	[CHAR_SOUND_SNORING3] =          'honk_sleeptalk.ogg', -- Sleep talking / mumbling
 --COUGHING (USED IN THE GAS MAZE)
 	[CHAR_SOUND_COUGHING1] =         'honk_laugh1.ogg', -- Cough take 1
 	[CHAR_SOUND_COUGHING2] =         'honk_laugh2.ogg', -- Cough take 2
 	[CHAR_SOUND_COUGHING3] =         'honk_laugh3.ogg', -- Cough take 3
 --DEATH
-	[CHAR_SOUND_DYING] =             'honk_thathurts.ogg', -- Dying from damage
-	[CHAR_SOUND_DROWNING] =          'CharDrowning.ogg', -- Running out of air underwater
-	[CHAR_SOUND_MAMA_MIA] =          'honk_real.ogg' -- Booted out of level
+	[CHAR_SOUND_DYING] =             'honk_bb_sorryidied.ogg', -- Dying from damage
+	[CHAR_SOUND_DROWNING] =          'honk_drown.ogg', -- Running out of air underwater
+	[CHAR_SOUND_MAMA_MIA] =          {'honk_bb_yousuck.ogg', 'honk_real.ogg'}, -- Booted out of level
 }
 
 _G.charSelect.character_add_voice(E_MODEL_HONK, VOICETABLE_HONK)
