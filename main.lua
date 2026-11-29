@@ -1,4 +1,4 @@
--- name: [CS] Honk B. Clowne
+-- name: [CS] \\#fdfd69\\Honk \\#00baff\\B. \\#fd00cc\\Clowne
 -- description: who is that... q\n\nMade by: guess\n\n\\#ff7777\\This Pack requires Character Select\nto use as a Library!
 
 local TEXT_MOD_NAME = get_active_mod().name
@@ -71,7 +71,7 @@ local VOICETABLE_HONK = {
 	[CHAR_SOUND_DOH] =               'honk_crash2.ogg', -- Hard wall bonk
 	[CHAR_SOUND_OOOF] =              'honk_bb_wtf.ogg', -- Attacked in air
 	[CHAR_SOUND_OOOF2] =             {'honk_bb_dammit0.ogg', 'honk_bb_dammit1.ogg'}, -- Land from hard bonk
-	[CHAR_SOUND_HAHA] =              'honk_landing.ogg', -- Landing triple jump
+	[CHAR_SOUND_HAHA] =              'honk_bb_alright.ogg', -- Landing triple jump
 	[CHAR_SOUND_HAHA_2] =            'honk_ohmygod.ogg', -- Landing in water from big fall
 	[CHAR_SOUND_YAHOO] =             {'toad_hoo.ogg', 'toad_yeahhaha.ogg'}, -- Long jump
 	[CHAR_SOUND_DOH] =               {'honk_bb_ow1.ogg', 'honk_bb_ow2.ogg', 'honk_bb_ow3.ogg'}, -- Long jump wall bonk
@@ -88,7 +88,7 @@ local VOICETABLE_HONK = {
 	[CHAR_SOUND_ATTACKED] =          {'honk_bb_ow1.ogg', 'honk_bb_ow2.ogg', 'honk_bb_ow3.ogg'}, -- Damaged
 	[CHAR_SOUND_PANTING] =           'honk_low.ogg', -- Low health
 	[CHAR_SOUND_PANTING_COLD] =      'honk_phew.ogg', -- Getting cold
-	[CHAR_SOUND_ON_FIRE] =           {'honk_bb_scream0.ogg', 'honk_bb_scream1', 'Screams_Male_03.ogg'},  -- Burned
+	[CHAR_SOUND_ON_FIRE] =           {'honk_bb_scream0.ogg', 'honk_bb_scream1.ogg', 'Screams_Male_03.ogg'},  -- Burned
 --SLEEP SOUNDS
 	[CHAR_SOUND_IMA_TIRED] =         'honk_sleepy.ogg', -- Mario feeling tired
 	[CHAR_SOUND_YAWNING] =           'YawnOfAgony.ogg', -- Mario yawning before he sits down to sleep
