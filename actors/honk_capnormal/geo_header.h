@@ -1,0 +1,14 @@
+extern const GeoLayout honk_capnormal_geo_opt_1[];
+extern const GeoLayout honk_capnormal_geo[];
+extern Lights1 honk_capnormal_Blue__CAP__lights;
+extern Lights1 honk_capnormal_Black_lights;
+extern Vtx honk_capnormal_Cap_DL_mesh_layer_1_vtx_0[117];
+extern Gfx honk_capnormal_Cap_DL_mesh_layer_1_tri_0[];
+extern Vtx honk_capnormal_Cap_DL_mesh_layer_1_vtx_1[50];
+extern Gfx honk_capnormal_Cap_DL_mesh_layer_1_tri_1[];
+extern Gfx mat_honk_capnormal_Blue__CAP_[];
+extern Gfx mat_revert_honk_capnormal_Blue__CAP_[];
+extern Gfx mat_honk_capnormal_Black[];
+extern Gfx mat_revert_honk_capnormal_Black[];
+extern Gfx honk_capnormal_Cap_DL_mesh_layer_1_with_layer_1_revert[];
+extern Gfx honk_capnormal_Cap_DL_mesh_layer_1_with_layer_5_revert[];

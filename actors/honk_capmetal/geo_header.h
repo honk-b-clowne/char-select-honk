@@ -1,0 +1,11 @@
+extern const GeoLayout honk_capmetal_geo_opt_1[];
+extern const GeoLayout honk_capmetal_geo[];
+extern Lights1 honk_capmetal_Metal__METAL__lights;
+extern u8 honk_capmetal_Metal_Shade_rgba16_rgba16[];
+extern u8 honk_capmetal_Metal_Light_rgba16_rgba16[];
+extern Vtx honk_capmetal_Metal_Cap_DL_mesh_layer_1_vtx_0[162];
+extern Gfx honk_capmetal_Metal_Cap_DL_mesh_layer_1_tri_0[];
+extern Gfx mat_honk_capmetal_Metal__METAL_[];
+extern Gfx mat_revert_honk_capmetal_Metal__METAL_[];
+extern Gfx honk_capmetal_Metal_Cap_DL_mesh_layer_1_with_layer_1_revert[];
+extern Gfx honk_capmetal_Metal_Cap_DL_mesh_layer_1_with_layer_5_revert[];
