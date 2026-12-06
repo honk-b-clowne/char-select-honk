@@ -145,6 +145,16 @@ local PALETTE_HONK_RETRO = {
     [CAP]    = "5182ff",
 	[EMBLEM] = "db41c3"
 }
+local PALETTE_HONK_SANS = {
+    [PANTS]  = "000000",
+    [SHIRT]  = "ffffff",
+    [GLOVES] = "00baff",
+    [SHOES]  = "00baff",
+    [HAIR]   = "ffffff",
+    [SKIN]   = "ffffff",
+    [CAP]    = "00baff",
+	[EMBLEM] = "00baff"
+}
 local PALETTE_HONK_HENGUS = {
     [PANTS]  = "087093",
     [SHIRT]  = "00ffad",
@@ -239,6 +249,8 @@ local function on_character_select_load()
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_CLASSIC, "old")
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_RETRO, "older")
+
+    _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_SANS, "mega lovin' ya")
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_HENGUS, "blue man! ahh!!!")
 
