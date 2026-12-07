@@ -114,7 +114,6 @@ local CAPTABLE_HONK = {
     metal = smlua_model_util_get_id("honk_capmetal_geo"),
 }
 
-
 local PALETTE_HONK = {
     [PANTS]  = "252525",
     [SHIRT]  = "ffffff",
@@ -260,6 +259,9 @@ local function on_character_select_load()
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_GREEN, "green honk")
 
+    -- Physbones for the orbs
+    init_physbone_chain(E_MODEL_HONK, 0, .3, 1, 90, 90, nil) -- Left Orb
+    init_physbone_chain(E_MODEL_HONK, 1, .3, 1, 90, 90, nil) -- Right Orb
 
 
     _G.charSelect.character_add_health_meter(CT_HONK, HEALTH_METER_HONK)
@@ -268,7 +270,10 @@ local function on_character_select_load()
     _G.charSelect.character_set_category(CT_CHAR, TEXT_MOD_NAME)
 
     -- Adds credits to the credits menu
-    _G.charSelect.credit_add(TEXT_MOD_NAME, "You", "Pack")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "Honk", "honk")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "Denpakei", "Physbone help")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "FunkyMonkeyJay", "Physbone help")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "Boom! Buster, Mario Kart 64", "I stole voicelines from these")
 end
 
 -- Waits until the API is fully loaded before adding chars, just to be safe
