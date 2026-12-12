@@ -255,7 +255,7 @@ local function on_character_select_load()
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_GAMI, "the titular")
 
-    _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_SQUISHY, "some kind of... better coin")
+    _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_SQUISHY, "li'l miss coins")
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_GREEN, "green honk")
 
@@ -270,7 +270,8 @@ local function on_character_select_load()
     _G.charSelect.character_set_category(CT_CHAR, TEXT_MOD_NAME)
 
     -- Adds credits to the credits menu
-    _G.charSelect.credit_add(TEXT_MOD_NAME, "Honk", "honk")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "Honk B. Clowne", "honk")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "Squishy6094", "Better Coins Compatability")
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Denpakei", "Physbone help")
     _G.charSelect.credit_add(TEXT_MOD_NAME, "FunkyMonkeyJay", "Physbone help")
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Boom! Buster, Mario Kart 64", "I stole voicelines from these")
