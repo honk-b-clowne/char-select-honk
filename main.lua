@@ -215,7 +215,7 @@ local HEALTH_METER_HONK = {
     
 -- Animations
 local newAnims = {
-    [charSelect.CS_ANIM_MENU] = "anim_CS_INTRO", 
+    [charSelect.CS_ANIM_MENU] = "CS_CUSTOM", 
 }
 
 --[[
@@ -280,7 +280,7 @@ local function on_character_select_load()
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Honk B. Clowne", "honk")
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Squishy6094", "Better Coins Compatability")
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Denpakei", "Physbone help")
-    _G.charSelect.credit_add(TEXT_MOD_NAME, "FunkyMonkeyJay", "Physbone help")
+    _G.charSelect.credit_add(TEXT_MOD_NAME, "FunkyMonkeyJay", "Coding, Physbone help")
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Boom! Buster, Mario Kart 64", "I stole voicelines from these")
 end
 
