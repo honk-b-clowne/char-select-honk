@@ -212,7 +212,11 @@ local HEALTH_METER_HONK = {
         [8] = get_texture_info("honkhealth-8"),
     }
 }
-
+    
+-- Animations
+local newAnims = {
+    [charSelect.CS_ANIM_MENU] = "anim_CS_INTRO", 
+}
 
 --[[
     Everything from here down where the data is applied
@@ -268,6 +272,9 @@ local function on_character_select_load()
 
     -- Gives your character(s) a category in the menu
     _G.charSelect.character_set_category(CT_CHAR, TEXT_MOD_NAME)
+
+    -- Loads Animations
+    _G.charSelect.character_add_animations(E_MODEL_HONK, newAnims)
 
     -- Adds credits to the credits menu
     _G.charSelect.credit_add(TEXT_MOD_NAME, "Honk B. Clowne", "honk")

@@ -11,7 +11,7 @@ const GeoLayout honk_Capless_Head[] = {
 			GEO_BRANCH(1, honk_geo_opt_1_1),
 			GEO_BRANCH(1, honk_geo_opt_2_1),
 			GEO_BRANCH(1, honk_geo_opt_3_1),
-			GEO_BRANCH(1, honk_geo_opt_4),
+			GEO_BRANCH(1, honk_geo_opt_4_1),
 			GEO_BRANCH(1, honk_geo_opt_5),
 			GEO_BRANCH(1, honk_geo_opt_6),
 			GEO_BRANCH(1, honk_geo_opt_7),
@@ -274,6 +274,13 @@ const GeoLayout honk_geo_opt_3[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
+const GeoLayout honk_geo_opt_4[] = {
+	GEO_NODE_START(),
+	GEO_OPEN_NODE(),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1_opt_4),
+	GEO_CLOSE_NODE(),
+	GEO_RETURN(),
+};
 const GeoLayout honk_geo_opt_1_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
@@ -298,7 +305,7 @@ const GeoLayout honk_geo_opt_3_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_4[] = {
+const GeoLayout honk_geo_opt_4_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -351,6 +358,13 @@ const GeoLayout honk_geo_opt_1_2_opt_1_opt_3[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
+const GeoLayout honk_geo_opt_1_2_opt_1_opt_4[] = {
+	GEO_NODE_START(),
+	GEO_OPEN_NODE(),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1_opt_4),
+	GEO_CLOSE_NODE(),
+	GEO_RETURN(),
+};
 const GeoLayout honk_Capless_Head_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
@@ -364,7 +378,7 @@ const GeoLayout honk_Capless_Head_opt_1[] = {
 			GEO_BRANCH(1, honk_geo_opt_1_1_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_2_1_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_3_1_opt_1),
-			GEO_BRANCH(1, honk_geo_opt_4_opt_1),
+			GEO_BRANCH(1, honk_geo_opt_4_1_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_5_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_6_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_7_opt_1),
@@ -396,7 +410,7 @@ const GeoLayout honk_geo_opt_3_1_opt_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_4_opt_1[] = {
+const GeoLayout honk_geo_opt_4_1_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -506,6 +520,7 @@ const GeoLayout honk_geo_opt_1_2[] = {
 												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_1),
 												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_2),
 												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_3),
+												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_4),
 											GEO_CLOSE_NODE(),
 										GEO_CLOSE_NODE(),
 										GEO_BRANCH(1, honk_Capless_Head_opt_1),
@@ -876,6 +891,7 @@ const GeoLayout honk_geo[] = {
 																		GEO_BRANCH(1, honk_geo_opt_1),
 																		GEO_BRANCH(1, honk_geo_opt_2),
 																		GEO_BRANCH(1, honk_geo_opt_3),
+																		GEO_BRANCH(1, honk_geo_opt_4),
 																	GEO_CLOSE_NODE(),
 																GEO_CLOSE_NODE(),
 																GEO_BRANCH(1, honk_Capless_Head),
