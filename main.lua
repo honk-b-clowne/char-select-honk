@@ -215,7 +215,8 @@ local HEALTH_METER_HONK = {
     
 -- Animations
 local newAnims = {
-    [charSelect.CS_ANIM_MENU] = "CS_CUSTOM", 
+    [charSelect.CS_ANIM_MENU] = "CS_CUSTOM",
+    [CHAR_ANIM_DIVE] = "DIVE",
 }
 
 --[[
