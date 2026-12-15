@@ -12,9 +12,9 @@ const GeoLayout honk_Capless_Head[] = {
 			GEO_BRANCH(1, honk_geo_opt_2_1),
 			GEO_BRANCH(1, honk_geo_opt_3_1),
 			GEO_BRANCH(1, honk_geo_opt_4_1),
-			GEO_BRANCH(1, honk_geo_opt_5_1),
-			GEO_BRANCH(1, honk_geo_opt_6_1),
-			GEO_BRANCH(1, honk_geo_opt_7_1),
+			GEO_BRANCH(1, honk_geo_opt_5),
+			GEO_BRANCH(1, honk_geo_opt_6),
+			GEO_BRANCH(1, honk_geo_opt_7),
 		GEO_CLOSE_NODE(),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
@@ -263,42 +263,21 @@ const GeoLayout honk_geo_opt_1[] = {
 const GeoLayout honk_geo_opt_2[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout honk_geo_opt_3[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1_opt_3),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout honk_geo_opt_4[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1),
-	GEO_CLOSE_NODE(),
-	GEO_RETURN(),
-};
-const GeoLayout honk_geo_opt_5[] = {
-	GEO_NODE_START(),
-	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1),
-	GEO_CLOSE_NODE(),
-	GEO_RETURN(),
-};
-const GeoLayout honk_geo_opt_6[] = {
-	GEO_NODE_START(),
-	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1),
-	GEO_CLOSE_NODE(),
-	GEO_RETURN(),
-};
-const GeoLayout honk_geo_opt_7[] = {
-	GEO_NODE_START(),
-	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Head_DL_mesh_layer_1_opt_4),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
@@ -334,7 +313,7 @@ const GeoLayout honk_geo_opt_4_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_5_1[] = {
+const GeoLayout honk_geo_opt_5[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -342,7 +321,7 @@ const GeoLayout honk_geo_opt_5_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_6_1[] = {
+const GeoLayout honk_geo_opt_6[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -350,7 +329,7 @@ const GeoLayout honk_geo_opt_6_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_7_1[] = {
+const GeoLayout honk_geo_opt_7[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_OPAQUE, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -368,42 +347,21 @@ const GeoLayout honk_geo_opt_1_2_opt_1_opt_1[] = {
 const GeoLayout honk_geo_opt_1_2_opt_1_opt_2[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout honk_geo_opt_1_2_opt_1_opt_3[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1_opt_3),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout honk_geo_opt_1_2_opt_1_opt_4[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1),
-	GEO_CLOSE_NODE(),
-	GEO_RETURN(),
-};
-const GeoLayout honk_geo_opt_1_2_opt_1_opt_5[] = {
-	GEO_NODE_START(),
-	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1),
-	GEO_CLOSE_NODE(),
-	GEO_RETURN(),
-};
-const GeoLayout honk_geo_opt_1_2_opt_1_opt_6[] = {
-	GEO_NODE_START(),
-	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1),
-	GEO_CLOSE_NODE(),
-	GEO_RETURN(),
-};
-const GeoLayout honk_geo_opt_1_2_opt_1_opt_7[] = {
-	GEO_NODE_START(),
-	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Head_DL_mesh_layer_1_opt_4),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
@@ -421,9 +379,9 @@ const GeoLayout honk_Capless_Head_opt_1[] = {
 			GEO_BRANCH(1, honk_geo_opt_2_1_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_3_1_opt_1),
 			GEO_BRANCH(1, honk_geo_opt_4_1_opt_1),
-			GEO_BRANCH(1, honk_geo_opt_5_1_opt_1),
-			GEO_BRANCH(1, honk_geo_opt_6_1_opt_1),
-			GEO_BRANCH(1, honk_geo_opt_7_1_opt_1),
+			GEO_BRANCH(1, honk_geo_opt_5_opt_1),
+			GEO_BRANCH(1, honk_geo_opt_6_opt_1),
+			GEO_BRANCH(1, honk_geo_opt_7_opt_1),
 		GEO_CLOSE_NODE(),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
@@ -460,7 +418,7 @@ const GeoLayout honk_geo_opt_4_1_opt_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_5_1_opt_1[] = {
+const GeoLayout honk_geo_opt_5_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -468,7 +426,7 @@ const GeoLayout honk_geo_opt_5_1_opt_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_6_1_opt_1[] = {
+const GeoLayout honk_geo_opt_6_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -476,7 +434,7 @@ const GeoLayout honk_geo_opt_6_1_opt_1[] = {
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
-const GeoLayout honk_geo_opt_7_1_opt_1[] = {
+const GeoLayout honk_geo_opt_7_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
 		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, honk_Capless_Head_Switch_Option_Capless_Head_mesh_layer_1),
@@ -563,9 +521,6 @@ const GeoLayout honk_geo_opt_1_2[] = {
 												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_2),
 												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_3),
 												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_4),
-												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_5),
-												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_6),
-												GEO_BRANCH(1, honk_geo_opt_1_2_opt_1_opt_7),
 											GEO_CLOSE_NODE(),
 										GEO_CLOSE_NODE(),
 										GEO_BRANCH(1, honk_Capless_Head_opt_1),
@@ -585,12 +540,12 @@ const GeoLayout honk_geo_opt_1_2[] = {
 									GEO_NODE_START(),
 									GEO_OPEN_NODE(),
 										GEO_ASM(0, geo_physbone_chain),
-										GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_TRANSPARENT, 24, -123, 147, 0, 0, 0, honk_Orbs_L_mesh_layer_1),
+										GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_TRANSPARENT, 24, -123, 147, 0, -180, 0, honk_Orbs_L_mesh_layer_1),
 									GEO_CLOSE_NODE(),
 									GEO_NODE_START(),
 									GEO_OPEN_NODE(),
 										GEO_ASM(1, geo_physbone_chain),
-										GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_TRANSPARENT, 24, -123, -148, 0, 0, 0, honk_Orbs_R_mesh_layer_1),
+										GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_TRANSPARENT, 24, -123, -148, 0, -180, 0, honk_Orbs_R_mesh_layer_1),
 									GEO_CLOSE_NODE(),
 									GEO_TRANSLATE_ROTATE(LAYER_TRANSPARENT, 133, -51, -126, 15, -33, -133),
 									GEO_OPEN_NODE(),
@@ -657,21 +612,21 @@ const GeoLayout honk_geo_opt_1_2[] = {
 							GEO_CLOSE_NODE(),
 						GEO_CLOSE_NODE(),
 					GEO_CLOSE_NODE(),
-					GEO_ANIMATED_PART(LAYER_TRANSPARENT, 13, 21, 49, NULL),
+					GEO_ANIMATED_PART(LAYER_TRANSPARENT, -18, 21, 49, NULL),
 					GEO_OPEN_NODE(),
 						GEO_ANIMATED_PART(LAYER_TRANSPARENT, 0, 0, 0, NULL),
 						GEO_OPEN_NODE(),
-							GEO_ANIMATED_PART(LAYER_TRANSPARENT, 89, 0, 0, honk_Left_Leg_mesh_layer_1),
+							GEO_ANIMATED_PART(LAYER_TRANSPARENT, 58, 0, 0, honk_Left_Leg_mesh_layer_1),
 							GEO_OPEN_NODE(),
 								GEO_ANIMATED_PART(LAYER_TRANSPARENT, 67, 0, 0, honk_Left_Shoe_mesh_layer_1),
 							GEO_CLOSE_NODE(),
 						GEO_CLOSE_NODE(),
 					GEO_CLOSE_NODE(),
-					GEO_ANIMATED_PART(LAYER_TRANSPARENT, 13, 21, -49, NULL),
+					GEO_ANIMATED_PART(LAYER_TRANSPARENT, -18, 21, -49, NULL),
 					GEO_OPEN_NODE(),
 						GEO_ANIMATED_PART(LAYER_TRANSPARENT, 0, 0, 0, NULL),
 						GEO_OPEN_NODE(),
-							GEO_ANIMATED_PART(LAYER_TRANSPARENT, 89, 0, 0, honk_Right_Leg_mesh_layer_1),
+							GEO_ANIMATED_PART(LAYER_TRANSPARENT, 58, 0, 0, honk_Right_Leg_mesh_layer_1),
 							GEO_OPEN_NODE(),
 								GEO_ANIMATED_PART(LAYER_TRANSPARENT, 67, 0, 0, NULL),
 								GEO_OPEN_NODE(),
@@ -937,9 +892,6 @@ const GeoLayout honk_geo[] = {
 																		GEO_BRANCH(1, honk_geo_opt_2),
 																		GEO_BRANCH(1, honk_geo_opt_3),
 																		GEO_BRANCH(1, honk_geo_opt_4),
-																		GEO_BRANCH(1, honk_geo_opt_5),
-																		GEO_BRANCH(1, honk_geo_opt_6),
-																		GEO_BRANCH(1, honk_geo_opt_7),
 																	GEO_CLOSE_NODE(),
 																GEO_CLOSE_NODE(),
 																GEO_BRANCH(1, honk_Capless_Head),
@@ -959,12 +911,12 @@ const GeoLayout honk_geo[] = {
 															GEO_NODE_START(),
 															GEO_OPEN_NODE(),
 																GEO_ASM(0, geo_physbone_chain),
-																GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, 24, -123, 147, 0, 0, 0, honk_Orbs_L_mesh_layer_1),
+																GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, 24, -123, 147, 0, -180, 0, honk_Orbs_L_mesh_layer_1),
 															GEO_CLOSE_NODE(),
 															GEO_NODE_START(),
 															GEO_OPEN_NODE(),
 																GEO_ASM(1, geo_physbone_chain),
-																GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, 24, -123, -148, 0, 0, 0, honk_Orbs_R_mesh_layer_1),
+																GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, 24, -123, -148, 0, -180, 0, honk_Orbs_R_mesh_layer_1),
 															GEO_CLOSE_NODE(),
 															GEO_TRANSLATE_ROTATE(LAYER_FORCE, 133, -51, -126, 15, -33, -133),
 															GEO_OPEN_NODE(),
@@ -1031,21 +983,21 @@ const GeoLayout honk_geo[] = {
 													GEO_CLOSE_NODE(),
 												GEO_CLOSE_NODE(),
 											GEO_CLOSE_NODE(),
-											GEO_ANIMATED_PART(LAYER_OPAQUE, 13, 21, 49, NULL),
+											GEO_ANIMATED_PART(LAYER_OPAQUE, -18, 21, 49, NULL),
 											GEO_OPEN_NODE(),
 												GEO_ANIMATED_PART(LAYER_OPAQUE, 0, 0, 0, NULL),
 												GEO_OPEN_NODE(),
-													GEO_ANIMATED_PART(LAYER_OPAQUE, 89, 0, 0, honk_Left_Leg_mesh_layer_1),
+													GEO_ANIMATED_PART(LAYER_OPAQUE, 58, 0, 0, honk_Left_Leg_mesh_layer_1),
 													GEO_OPEN_NODE(),
 														GEO_ANIMATED_PART(LAYER_OPAQUE, 67, 0, 0, honk_Left_Shoe_mesh_layer_1),
 													GEO_CLOSE_NODE(),
 												GEO_CLOSE_NODE(),
 											GEO_CLOSE_NODE(),
-											GEO_ANIMATED_PART(LAYER_OPAQUE, 13, 21, -49, NULL),
+											GEO_ANIMATED_PART(LAYER_OPAQUE, -18, 21, -49, NULL),
 											GEO_OPEN_NODE(),
 												GEO_ANIMATED_PART(LAYER_OPAQUE, 0, 0, 0, NULL),
 												GEO_OPEN_NODE(),
-													GEO_ANIMATED_PART(LAYER_OPAQUE, 89, 0, 0, honk_Right_Leg_mesh_layer_1),
+													GEO_ANIMATED_PART(LAYER_OPAQUE, 58, 0, 0, honk_Right_Leg_mesh_layer_1),
 													GEO_OPEN_NODE(),
 														GEO_ANIMATED_PART(LAYER_OPAQUE, 67, 0, 0, NULL),
 														GEO_OPEN_NODE(),
