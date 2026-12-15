@@ -9,6 +9,10 @@ local SWTM_EMOTION_FRICK = 5
 local SOUND_SCARY_SCREAM = audio_stream_load("sonic-exe-scream.mp3")
 audio_stream_set_volume_channel(SOUND_SCARY_SCREAM, MOD_AUDIO_CHANNEL_SFX)
 
+local TEX_SWEETUMS_FRICK_TINY = get_texture_info("Sweetums-Frick-Tiny")
+local TEX_SWEETUMS_FRICK_HEAD = get_texture_info("Sweetums-Frick-Head")
+local TEX_SWEETUMS_FRICK_BODY = get_texture_info("Sweetums-Frick-Body")
+
 local function rot_x(x, y, angle)
     return x * coss(angle) - y * sins(angle)
 end
@@ -17,22 +21,11 @@ local function rot_y(x, y, angle)
     return x * sins(angle) + y * coss(angle)
 end
 
-local function lengthdir_x(len, angle)
-    return sins(angle)*len
-end
-
-local function lengthdir_y(len, angle)
-    return sins(angle)*len
-end
-
-local function point_direction(x1, y1, x2, y2)
-    return atan2s(y2 - y1, x2 - x1)
-end
-
 local sweetumFrickTinyX = 0
 local sweetumFrickTinyY = 0
 local sweetumFrickTinyVelX = 0
 local sweetumFrickTinyVelY = 0
+local sweetumFrickRot = 0
 
 local sweetumFrickAngleSpeed = 0;
 local sweetumFrickGrabbed = false;
@@ -72,7 +65,7 @@ local sweetumState = {
         tex = get_texture_info("Sweetums-React-Scary"),
     },
     [SWTM_EMOTION_FRICK] = {
-        tex = get_texture_info("Sweetums-React-Angry"),
+        tex = get_texture_info("Sweetums-React-Empty"),
         func = function (state)
             local l = gLakituState
             local sW = djui_hud_get_screen_width()
@@ -97,6 +90,7 @@ local sweetumState = {
             elseif state.emotionState == 1 then
                 sweetumFrickTinyX = sweetumFrickTinyX + sweetumFrickTinyVelX
                 sweetumFrickTinyY = sweetumFrickTinyY - sweetumFrickTinyVelY
+                sweetumFrickRot = sweetumFrickRot + (math.abs(sweetumFrickTinyVelY) + 1)*0x200
 
                 sweetumFrickTinyVelY = sweetumFrickTinyVelY - 0.5
                 if sweetumFrickTinyY > sH + 100 then
@@ -121,7 +115,7 @@ local sweetumState = {
 
                 state.emotionState = state.emotionState + 1
             elseif state.emotionState == 3 then
-                sweetumFrickX = sW*0.5 - 32 + rot_x(0, -80, sweetumFrickImageAngle) + sweetumFrickCamVel*10;
+                sweetumFrickX = sW*0.5 + rot_x(0, -80, sweetumFrickImageAngle) + sweetumFrickCamVel*10;
                 sweetumFrickY = sH*0.5 + sweetumFrickJumpOffset + rot_y(0, -80, sweetumFrickImageAngle) - math.abs(sweetumFrickCamVel)*5;
                 sweetumFrickJumpOffset = sweetumFrickJumpOffset + sweetumFrickJumpSpeed;
                 sweetumFrickJumpSpeed = math.lerp(sweetumFrickJumpSpeed, (64 - sweetumFrickJumpOffset) / 4, 0.25);
@@ -219,18 +213,21 @@ local sweetumState = {
             end]]
 
             if state.emotionState < 3 then
-                djui_hud_render_texture(state[SWTM_EMOTION_SCARY].tex, sweetumFrickTinyX, sweetumFrickTinyY, 1, 1)
+                djui_hud_set_rotation(sweetumFrickRot, 0.5, 0.5)
+                djui_hud_render_texture(TEX_SWEETUMS_FRICK_TINY, sweetumFrickTinyX, sweetumFrickTinyY, 1, 1)
             else
+                local scale = 0.5
                 --body
-                djui_hud_set_rotation(sweetumFrickBodyAngle, 0.5, 0.5)
-                djui_hud_render_texture(state[SWTM_EMOTION_SCARY].tex, sweetumFrickX + rot_x(0, 80, -sweetumFrickImageAngle), sweetumFrickY + rot_y(0, 80, -sweetumFrickImageAngle), 1, 1);
+                djui_hud_set_rotation(sweetumFrickBodyAngle, scale, scale)
+                djui_hud_render_texture(TEX_SWEETUMS_FRICK_BODY, sweetumFrickX + rot_x(0, 80, -sweetumFrickImageAngle) - TEX_SWEETUMS_FRICK_BODY.width*scale*0.5, sweetumFrickY + rot_y(0, 80, -sweetumFrickImageAngle) - TEX_SWEETUMS_FRICK_BODY.height*scale*0.5, scale, scale);
                 --ears
                 --djui_hud_render_texture(state[SWTM_EMOTION_SCARY].tex, 0, x + rot_x(-50, 0, image_angle), y + rot_y(-50, 0, image_angle), -1, 1, BodyAngle, c_white, 1);
                 --djui_hud_render_texture(state[SWTM_EMOTION_SCARY].tex, 1, x + rot_x(50, 0, image_angle), y + rot_y(50, 0, image_angle), 1, 1, BodyAngle, c_white, 1);
                 --head
-                djui_hud_set_rotation(sweetumFrickImageAngle, 0.5, 0.5)
-                djui_hud_render_texture(state[SWTM_EMOTION_SCARY].tex, sweetumFrickX, sweetumFrickY, 1, 1);
+                djui_hud_set_rotation(sweetumFrickImageAngle, scale, scale)
+                djui_hud_render_texture(TEX_SWEETUMS_FRICK_HEAD, sweetumFrickX - TEX_SWEETUMS_FRICK_HEAD.width*scale*0.5, sweetumFrickY - TEX_SWEETUMS_FRICK_HEAD.height*scale*0.5, scale, scale);
             end
+            djui_hud_set_rotation(0, 0, 0)
             sweetumFrickBodyAngle = sweetumFrickBodyAngle + ((math.s16(sweetumFrickImageAngle - sweetumFrickBodyAngle))) / 5;
 
             sweetumFrickAttackTimer = sweetumFrickAttackTimer + 0.016666666666666666*2
