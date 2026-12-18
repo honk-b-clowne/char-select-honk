@@ -154,6 +154,16 @@ local PALETTE_HONK_SANS = {
     [CAP]    = "00baff",
 	[EMBLEM] = "00baff"
 }
+local PALETTE_HONK_KING = {
+    [PANTS]  = "fcb800",
+    [SHIRT]  = "fcb800",
+    [GLOVES] = "ac1000",
+    [SHOES]  = "ac1000",
+    [HAIR]   = "ffffff",
+    [SKIN]   = "fcb800",
+    [CAP]    = "fcb800",
+	[EMBLEM] = "ac1000"
+}
 local PALETTE_HONK_HENGUS = {
     [PANTS]  = "087093",
     [SHIRT]  = "00ffad",
@@ -256,6 +266,8 @@ local function on_character_select_load()
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_SANS, "mega lovin' ya")
 
+    _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_KING, "card cueen")
+
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_HENGUS, "blue man! ahh!!!")
 
     _G.charSelect.character_add_palette_preset(E_MODEL_HONK, PALETTE_HONK_GAMI, "the titular")
@@ -267,7 +279,8 @@ local function on_character_select_load()
     -- Physbones for the orbs
     init_physbone_chain(E_MODEL_HONK, 0, .3, 1, 90, 90, nil) -- Left Orb
     init_physbone_chain(E_MODEL_HONK, 1, .3, 1, 90, 90, nil) -- Right Orb
-
+    init_physbone_chain(E_MODEL_HONK, 2, .3, 1, 90, 90, nil) -- Left Orb (Capless)
+    init_physbone_chain(E_MODEL_HONK, 3, .3, 1, 90, 90, nil) -- Right Orb (Capless)
 
     _G.charSelect.character_add_health_meter(CT_HONK, HEALTH_METER_HONK)
 
